@@ -1,0 +1,3 @@
+FLA Probe 1.2 – Entwicklungsstand
+Alle Dateien gemeinsam auf einen HTTPS-Webhost laden (z.B. GitHub Pages). In Safari öffnen, Teilen > Zum Home-Bildschirm. Einmal online laden. index.html kann am Computer auch direkt geöffnet werden, ohne PWA-Offline-Cache.
+Original-MP3 und beide PDF-Dateien in Einstellungen importieren. Die Originaldateien konnten in der Entwicklungsumgebung nicht heruntergeladen werden. Fehlerkatalog noch nicht offiziell eingearbeitet; manuelle Fehlerbezeichnungen möglich. PDF-Suche/Zoom abhängig vom Geräteviewer; Kapitel-Schnellzugriffe fehlen. Datensicherung umfasst Trainingsdaten, nicht die separat importierten Mediendateien. Kein iPhone-Praxistest durchgeführt. Keine Videoanalyse.
